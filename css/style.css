@@ -1,0 +1,164 @@
+body {
+    font-family: "Roboto", "Open Sans", sans-serif;
+    background-color: #1e202b;
+}
+
+/* stert navbar */
+.navbar {
+    color: #fff;
+}
+
+.navbar .nav-link.active {
+    border-color: #009ad8 !important;
+    color: #009ad8 !important;
+}
+
+.nav-link {
+    color: #fff !important;
+    padding: 5px 25px !important;
+    border: 2px solid transparent;
+    border-radius: 30px;
+}
+
+.nav-link:hover {
+    border-color: #009ad8 !important;
+    color: #009ad8 !important;
+}
+
+
+/* end navbar  */
+
+/* start main content */
+.weather {
+    background-color: #1e202b;
+    background-image: url(../images/banner.png);
+    background-repeat: no-repeat;
+    height: 90vh;
+}
+
+.input-group input {
+    background-color: #1e202b;
+    border-radius: 50px !important;
+    margin-top: 70px;
+    border: none !important;
+    padding: 18px 20px;
+}
+
+.input-group input:focus {
+    box-shadow: none !important;
+    border: none !important;
+    outline: none !important;
+    background-color: #1e202b !important;
+    color: #fff;
+}
+
+
+.input-group input::placeholder {
+    color: #7b7c7c;
+    padding: 0px 25px;
+}
+
+
+.input-group .btn {
+    margin-top: 74px;
+    margin-right: 5px !important;
+    background-color: #009ad8;
+    color: #fff;
+    padding: 13px 40px;
+    border-radius: 50px !important;
+    z-index: 999999 !important;
+}
+
+.cards {
+    margin-top: 70px;
+}
+
+.card {
+    background-color: #25262e;
+}
+
+.card .head {
+    background-color: #1e202b;
+}
+
+.card .head p {
+    color: #7b7c7c;
+    padding: 0px 10px;
+    color: #fff;
+}
+
+.card .body {
+    padding: 30px 20px;
+}
+
+.card .body h3 {
+    font-size: 18px;
+    color: #fff;
+}
+
+.card .body h2 {
+    font-size: 90px;
+    color: #fff;
+}
+
+.card .body p {
+    font-size: 14px;
+    color: #009ad8;
+}
+
+.card .body span {
+    margin-right: 20px;
+    color: #7b7c7c;
+}
+
+.cards .one {
+    background-color: #323544;
+}
+
+.cards .two {
+    background-color: #1e202b;
+}
+
+
+.cards .three {
+    background-color: #323544;
+}
+
+.cards .head-two {
+    background-color: #323544;
+}
+
+
+.footer {
+    background-color: #323544;
+}
+
+.footer .icons {
+    margin-top: 75px;
+}
+
+.footer .icons i {
+    margin: 0px 5px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background-color: #1e202b;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    padding-top: 10px;
+    color: #009ad8;
+    transition: all 0.5s;
+}
+
+.footer .icons i:hover {
+    background-color: #009ad8;
+    color: #fff;
+}
+
+.footer p {
+    color: #bfc1c8;
+    margin-bottom: 0;
+    padding-bottom: 50px;
+}
+
+/* end main content */

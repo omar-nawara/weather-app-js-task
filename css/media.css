@@ -1,0 +1,28 @@
+/* 992 */
+@media screen and (max-width: 992px) {
+    .footer .container {
+        margin-top: 500px !important;
+        display: flex;
+        flex-direction: column !important;
+        flex-wrap: wrap;
+    }
+
+    .footer .input-two {
+        width: 100% !important;
+    }
+
+    .footer .group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer .icons {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
+    .footer .btn-two {
+        padding: 13px 10px;
+    }
+
+}
